@@ -29,7 +29,6 @@ console.log(savedDoc);
 
 async function main() {
  try {
- if (!MONGO_URI) throw new Error('Set MONGO_URI in your environment before running this script.');
  await mongoose.connect(MONGO_URI);
  console.log('Connected to MongoDB');
  await insertOne();
